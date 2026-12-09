@@ -10,7 +10,7 @@
 A free LaTeX editor for Windows, macOS and Linux.<br>
 Your source on the left, the PDF on the right, and every project a plain folder on your computer.
 
-[Website](https://getoverdesk.github.io) · [Releases](https://github.com/getoverdesk/overdesk/releases) · [Report a bug](https://github.com/getoverdesk/overdesk/issues/new?template=bug_report.yml) · [Discussions](https://github.com/getoverdesk/overdesk/discussions) · [Français](#en-français)
+[Website](https://getoverdesk.com) · [Releases](https://github.com/getoverdesk/overdesk/releases) · [Report a bug](https://github.com/getoverdesk/overdesk/issues/new?template=bug_report.yml) · [Discussions](https://github.com/getoverdesk/overdesk/discussions) · [Français](#en-français)
 
 <img src="assets/editor.jpg" alt="Overdesk: LaTeX source on the left, the typeset PDF on the right" width="860">
 
@@ -45,7 +45,7 @@ Your projects are folders on your disk. Overdesk has no telemetry and no account
 
 ## Follow
 
-[Website](https://getoverdesk.github.io) · [Bluesky](https://bsky.app/profile/getoverdesk.bsky.social) · [Mastodon](https://fediscience.org/@getoverdesk) · [X](https://x.com/getoverdesk) · [LinkedIn](https://www.linkedin.com/company/getoverdesk) · [YouTube](https://www.youtube.com/@getoverdesk)
+[Website](https://getoverdesk.com) · [Bluesky](https://bsky.app/profile/getoverdesk.bsky.social) · [Mastodon](https://fediscience.org/@getoverdesk) · [X](https://x.com/getoverdesk) · [LinkedIn](https://www.linkedin.com/company/getoverdesk) · [YouTube](https://www.youtube.com/@getoverdesk)
 
 ---
 
