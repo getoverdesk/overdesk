@@ -16,9 +16,9 @@ Your source on the left, the PDF on the right, and every project a plain folder 
 
 </div>
 
-## Where things stand
+## Download
 
-Overdesk is in private testing. The first public release will be published on the [Releases](https://github.com/getoverdesk/overdesk/releases) page of this project, with installers for Windows, macOS (one app for Intel and Apple silicon) and Linux (AppImage, `.deb`, `.rpm`). This project is where you will download it, report bugs and suggest ideas. The source code is not public.
+Get the latest version from [getoverdesk.com/download](https://getoverdesk.com/download) or the [Releases](https://github.com/getoverdesk/overdesk/releases/latest) page: installers for Windows, macOS (one app for Intel and Apple silicon) and Linux (AppImage, `.deb`, `.rpm`). Overdesk updates itself after that. This project is also where you report bugs and suggest ideas. The source code is not public.
 
 ## What it does
 
