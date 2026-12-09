@@ -45,7 +45,7 @@ Your projects are folders on your disk. Overdesk has no telemetry and no account
 
 ## Follow
 
-[Website](https://getoverdesk.com) · [Bluesky](https://bsky.app/profile/getoverdesk.bsky.social) · [Mastodon](https://fediscience.org/@getoverdesk) · [X](https://x.com/getoverdesk) · [LinkedIn](https://www.linkedin.com/company/getoverdesk) · [YouTube](https://www.youtube.com/@getoverdesk)
+[Website](https://getoverdesk.com) · [Bluesky](https://bsky.app/profile/getoverdesk.com) · [Mastodon](https://fediscience.org/@getoverdesk) · [X](https://x.com/getoverdesk) · [LinkedIn](https://www.linkedin.com/company/getoverdesk) · [YouTube](https://www.youtube.com/@getoverdesk)
 
 ---
 
