@@ -1,0 +1,35 @@
+name: Feature request (Proposer une idée)
+description: Suggest an improvement. (Proposer une amélioration.)
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in English or in French. (Vous pouvez écrire en français ou en anglais.)
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Before you start (Avant de commencer)
+      options:
+        - label: I searched existing issues and discussions. (J’ai cherché dans les signalements et les discussions existants.)
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do? (Ce que vous essayez de faire)
+      description: Describe the situation, not only the solution. (Décrivez la situation, pas seulement la solution.)
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Overdesk to do? (Ce que vous aimeriez qu’Overdesk fasse)
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: How do you work around it today? (Comment vous contournez le problème aujourd’hui)
+    validations:
+      required: false

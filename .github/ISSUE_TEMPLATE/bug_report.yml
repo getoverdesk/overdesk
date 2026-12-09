@@ -1,0 +1,61 @@
+name: Bug report (Signaler un bug)
+description: Something does not work as expected. (Quelque chose ne marche pas comme prévu.)
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report it. (Merci de prendre le temps de le signaler.)
+        You can write in English or in French. (Vous pouvez écrire en français ou en anglais.)
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Before you start (Avant de commencer)
+      options:
+        - label: I searched existing issues. (J’ai cherché dans les signalements existants.)
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: Overdesk version (Version d’Overdesk)
+      description: Settings, About. (Réglages, À propos.)
+      placeholder: "0.3.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and version (Système et version)
+      placeholder: "Windows 11 23H2, macOS 14.5, Fedora 44…"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened? (Que s’est-il passé ?)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce (Étapes pour reproduire)
+      placeholder: |
+        1. …
+        2. …
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect? (Ce que vous attendiez)
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log or screenshot (Journal ou capture d’écran)
+      description: Paste the raw log (Problems, Raw log) or drag an image here. Remove anything private. (Collez le journal brut ou glissez une image ici. Retirez ce qui est privé.)
+    validations:
+      required: false
